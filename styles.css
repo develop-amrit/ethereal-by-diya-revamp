@@ -80,8 +80,13 @@ body {
   color: var(--ink);
   background: var(--cream);
   caret-color: var(--rose);
-  overflow-x: hidden;
+  overflow-x: clip;
   border-top: 4px solid var(--maroon);
+}
+
+/* Unwrap mount so .site-header sticks across the entire page height */
+#site-header-mount {
+  display: contents;
 }
 
 body[data-page="collections"] { border-top-color: var(--rose); }
