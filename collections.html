@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections &amp; Shop | Ethereal By Diya</title>
+  <meta name="description" content="Browse all 12 handmade gift collections at Ethereal By Diya: handwritten letters, custom magazines, hampers, gifts for him, scrapbooks, and resin art." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="collections">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Distinct Rose-Deep Page Banner -->
+    <section class="page-banner band-rose">
+      <div class="page-banner-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Collections</span></nav>
+          <h1>All handmade collections</h1>
+          <p>Handwritten letters, custom magazines, resin art, crochet bouquets, and hampers sorted by occasion so you can pick fast.</p>
+        </div>
+        <div class="banner-meta">
+          <div><strong>12 clean collections</strong>Zero empty or duplicate seasonal pages</div>
+          <div><strong>Pan-India shipping</strong>4–6 days making · 7–12 working days total</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marigold-Tinted Collections Filter Band -->
+    <section class="band band-marigold">
+      <div class="wrap">
+        <div class="filter-bar">
+          <div class="pill-row">
+            <button class="pill-btn active" type="button" data-occ="all">All occasions</button>
+            <button class="pill-btn" type="button" data-occ="love">Anniversary &amp; Proposals</button>
+            <button class="pill-btn" type="button" data-occ="birthday">Birthdays</button>
+            <button class="pill-btn" type="button" data-occ="him">Gifts For Him</button>
+            <button class="pill-btn" type="button" data-occ="wedding">Weddings &amp; Bride Tribe</button>
+            <button class="pill-btn" type="button" data-occ="home">Home &amp; Spiritual</button>
+          </div>
+          <span class="imp-tag">Hover cards to inspect clean SEO URLs</span>
+        </div>
+        <div class="bento-cols" id="allCollectionsGrid"></div>
+      </div>
+    </section>
+
+    <!-- White Full Filterable Catalog Band -->
+    <section class="band band-white" id="products">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2>Shop featured pieces</h2>
+            <p id="catalogCount">Showing 12 gifts</p>
+          </div>
+          <select class="sort-select" id="sortSelect" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+        </div>
+        <div class="filter-bar">
+          <div class="pill-row">
+            <button class="pill-btn active" type="button" data-cat="all">All gifts</button>
+            <button class="pill-btn" type="button" data-cat="letters">Letters &amp; Notes</button>
+            <button class="pill-btn" type="button" data-cat="magazines">Magazines &amp; Books</button>
+            <button class="pill-btn" type="button" data-cat="hampers">Hampers &amp; Proposals</button>
+            <button class="pill-btn" type="button" data-cat="resin">Resin &amp; Mantra</button>
+            <button class="pill-btn" type="button" data-cat="him">For Him</button>
+          </div>
+        </div>
+        <div class="products-grid" id="catalogProducts"></div>
+      </div>
+    </section>
+
+    <!-- Blush Custom Callout -->
+    <section class="band band-blush">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;">
+        <div>
+          <h2 style="font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:8px;">Need something built to a fixed budget?</h2>
+          <p style="margin:0;color:var(--ink-soft);">Message your amount (for example ₹1,200 or ₹2,500) and we will put together a mix on WhatsApp.</p>
+        </div>
+        <a href="contact.html" class="btn btn-maroon">Ask the studio</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
